@@ -1,16 +1,17 @@
 # Personal Operating System
 
-**For high-performers who want their habits, focus, and health running on autopilot.** — built in-house by [Skill&nbsp;Me](https://skillme.dev).
+**For high-performers who want their habits, focus, and health running on autopilot.** — built in-house by [Skill&nbsp;Me](https://skillme.dev/?utm_source=github&utm_medium=readme&utm_campaign=pack-personal-operating-system).
 
 Stop white-knuckling your way through the day. Install the operating system high-performers run on: habits that stick without willpower, deep-focus blocks that protect your best hours, sleep and stress under control, and a second brain that remembers so you don't have to. Reach for this when your routines have drifted and you want one coherent system instead of a dozen disconnected hacks.
 
-⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
-
 ## Install
 
-- **From the catalog:** [skillme.dev/pack/personal-operating-system](https://skillme.dev/pack/personal-operating-system) — install the whole pack into Claude in one step.
+- **Claude, ChatGPT, Codex, Cursor (connector):** [install the whole pack from skillme.dev](https://skillme.dev/pack/personal-operating-system?utm_source=github&utm_medium=readme&utm_campaign=pack-personal-operating-system) — one connection, then ask for any skill by name.
+- **As files for Codex, Cursor, or Claude Code:** `npx @skillme/cli add habit-builder sleep-optimizer study-system journal-framework decision-making stress-management goals-accountability second-brain deep-work-planner --target all`
 - **With the skills CLI:** `npx skills add SkillMedev/personal-operating-system`
-- **Manually:** copy any `skills/<slug>/SKILL.md` into your Claude skills directory.
+- **Manually:** copy any `skills/<slug>/SKILL.md` into `.agents/skills/`, `.cursor/skills/`, or `.claude/skills/`.
+
+⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
 
 ## Skills in this pack
 
@@ -27,4 +28,4 @@ Stop white-knuckling your way through the day. Install the operating system high
 ## License
 
 MIT — see [LICENSE](LICENSE). Skills are portable `SKILL.md` files; the canonical
-copies live in the [Skill&nbsp;Me catalog](https://skillme.dev).
+copies live in the [Skill&nbsp;Me catalog](https://skillme.dev/browse?utm_source=github&utm_medium=readme&utm_campaign=pack-personal-operating-system).
